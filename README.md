@@ -1,14 +1,14 @@
-# Portfólio - Thasso Holanda | Front-End Developer
+# Portfólio - Thasso Holanda | Web Developer
 
 Portfólio reunindo projetos que demonstram minha evolução técnica por meio de aplicações web construídas com diferentes tecnologias e desafios.
 
 ## Sobre mim
 
-Sou estudante de Jogos Digitais (IFBA) em transição para o desenvolvimento Front-End.
+Sou graduando em Jogos Digitais pelo Instituto Federal da Bahia (IFBA), com foco em desenvolvimento web.
 
-Minha experiência com desenvolvimento de jogos despertou o interesse pela criação de interfaces interativas e produtos digitais. Desde então, venho construindo projetos que exploram desde HTML, CSS e JavaScript até React, Next.js, consumo de APIs REST e integração entre Front-End e Back-End.
+Minha experiência com jogos despertou o interesse pela criação de interfaces interativas e produtos digitais. Desde então, desenvolvo projetos com HTML, CSS, JavaScript, React, APIs REST e integração com back-end e bancos de dados.
 
-Atualmente busco minha primeira oportunidade como Desenvolvedor Front-End, aplicando fundamentos sólidos enquanto continuo evoluindo tecnicamente.
+Busco uma oportunidade de estágio em Desenvolvimento de Software para contribuir com projetos reais e evoluir tecnicamente em equipe.
 
 ---
 
@@ -20,15 +20,13 @@ Atualmente busco minha primeira oportunidade como Desenvolvedor Front-End, aplic
 - CSS3
 - JavaScript
 - React
-- TypeScript
-- Next.js
-- Tailwind CSS
 - Vite
 
 ### Back-End
 
-- ASP.NET Core Web API
-- Entity Framework Core
+- C#
+- ASP.NET Core
+- Npgsql
 
 ### Banco de Dados
 
@@ -36,126 +34,77 @@ Atualmente busco minha primeira oportunidade como Desenvolvedor Front-End, aplic
 
 ### Ferramentas
 
-- Git
-- GitHub
+- Git e GitHub
+- VS Code
+- Figma
 - Vercel
+- Render
 - Unity (C#)
 
 ---
 
-# Projetos em Destaque
+## Projetos em Destaque
 
-## DailyXP
+### DailyXP Core
 
-Aplicação Full Stack que transforma mecânicas de jogos em um sistema de acompanhamento de hábitos.
+Aplicação Full Stack que transforma mecânicas de jogos em um sistema de acompanhamento de hábitos, com CRUD, integração via API REST e persistência em PostgreSQL.
 
-Principais conceitos:
+**Stack:** React • JavaScript • Vite • ASP.NET Core • Npgsql • PostgreSQL
 
-- Arquitetura Front-End + Back-End
-- Integração entre React e ASP.NET Core
-- Persistência em PostgreSQL
-- API REST
-- Componentização
-- CRUD completo
+[Demo](https://phel-lip.github.io/dailyxp-core/) | [Código](https://github.com/Phel-lip/dailyxp-core)
 
-**Stack:** React • TypeScript • Vite • ASP.NET Core • Entity Framework • PostgreSQL
+### Evoluir Clínica
 
----
+Landing page responsiva para cliente real, com foco em apresentação de serviços, componentização, identidade visual e integração com WhatsApp.
 
-## Clinic Landing
+**Stack:** React • JavaScript • Vite • Figma • Vercel
 
-Primeiro projeto entregue para um cliente real, com foco em adaptação e manutenção de uma aplicação moderna.
+[Demo](https://evoluir.convertstudio.com.br/) | [Código](https://github.com/Phel-lip/clinica-landing-template)
 
-Principais conceitos:
+### Wiki Gamer
 
-- Componentização
-- Responsividade
-- Organização de projeto em Next.js
-- Tailwind CSS
-- Deploy na Vercel
-
-**Stack:** React • Next.js • TypeScript • Tailwind CSS
-
----
-
-## Wiki Gamer
-
-Aplicação que consome a API RAWG para pesquisa de jogos e exibição dinâmica de informações.
-
-Principais conceitos:
-
-- Consumo de API REST
-- Manipulação do DOM
-- Renderização dinâmica
-- Requisições assíncronas
-- Interface responsiva
+Aplicação que consome a API RAWG para pesquisa de jogos e exibição dinâmica de informações, explorando manipulação do DOM e requisições assíncronas.
 
 **Stack:** HTML • CSS • JavaScript • REST API
 
----
+[Demo](https://phel-lip.github.io/wikiGamer/) | [Código](https://github.com/Phel-lip/wikiGamer)
 
-## Portal IFBA
+### Portfólio Dev
 
-Aplicação desenvolvida para centralizar informações e facilitar o acesso rápido a páginas importantes.
+Portfólio profissional responsivo com navegação inspirada em interfaces de jogos.
 
-Principais conceitos:
+**Stack:** HTML • CSS • JavaScript • GitHub Pages
 
-- HTML semântico
-- CSS responsivo
-- JavaScript
-- Organização de interface
-- Acessibilidade
+[Demo](https://phel-lip.github.io/portfolio-dev/) | [Código](https://github.com/Phel-lip/portfolio-dev)
+
+### Portal IFBA
+
+Aplicação desenvolvida para centralizar informações e facilitar o acesso a recursos institucionais, com recursos de acessibilidade e interface responsiva.
 
 **Stack:** HTML • CSS • JavaScript
 
----
+[Demo](https://phel-lip.github.io/Projeto-Portal/) | [Código](https://github.com/Phel-lip/Projeto-Portal)
 
-## BFS Algorithm Visualizer
+### Demo Joguinho 2D
+
+Protótipo interativo para explorar movimentação, colisões, pontuação e organização em cenas.
+
+**Stack:** JavaScript • Phaser
+
+[Demo](https://phel-lip.itch.io/demo-phaser4) | [Código](https://github.com/Phel-lip/Demo-Joguinho-2D)
+
+### BFS Algorithm Visualizer
 
 Visualizador interativo do algoritmo Breadth-First Search desenvolvido em equipe durante a graduação.
-
-Principais conceitos:
-
-- Algoritmos
-- Estruturas de dados
-- Lógica de programação
-- Desenvolvimento colaborativo
-- Unity WebGL
 
 **Stack:** Unity • C#
 
 ---
 
-## Jogos Desenvolvidos
-
-Projetos publicados durante minha formação em Jogos Digitais.
-
-🔗 https://phel-lip.itch.io/
-
----
-
-## Acesse o Portfólio
-
-https://phel-lip.github.io/portfolio-dev/
-
----
-
-## Objetivo
-
-Busco minha primeira oportunidade como Desenvolvedor Front-End (Estágio ou Júnior), contribuindo em projetos reais enquanto continuo evoluindo em desenvolvimento web, arquitetura de aplicações e boas práticas de programação.
-
----
-
 ## Contato
 
-GitHub:
-https://github.com/Phel-lip
-
-LinkedIn:
-https://linkedin.com/in/thassoholanda
-
-E-mail:
-thasso2011@gmail.com
-
-Portfólio:
-https://phel-lip.github.io/portfolio-dev/
+- [Portfólio](https://phel-lip.github.io/portfolio-dev/)
+- [Currículo](https://phel-lip.github.io/portfolio-dev/Thasso_Holanda_CV.pdf)
+- [GitHub](https://github.com/Phel-lip)
+- [LinkedIn](https://linkedin.com/in/thassoholanda)
+- E-mail: thasso2011@gmail.com
